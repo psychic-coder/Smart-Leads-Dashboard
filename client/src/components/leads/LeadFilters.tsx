@@ -43,6 +43,11 @@ export function LeadFilters({ isFetching }: LeadFiltersProps): React.JSX.Element
 
   React.useEffect(() => {
     setSearchParams((prev) => {
+      const currentSearch = prev.get('search') ?? '';
+      if (debouncedSearch === currentSearch) {
+        return prev;
+      }
+
       const next = new URLSearchParams(prev);
       if (debouncedSearch) {
         next.set('search', debouncedSearch);

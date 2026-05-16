@@ -50,17 +50,6 @@ This project successfully implements all mandatory core features, advanced requi
 
 ---
 
-## 📸 Screenshots & Walkthrough
-
-*(Add your screenshots here before submission to showcase your UI)*
-
-- `[Screenshot 1: Dashboard with charts and statistics]`
-- `[Screenshot 2: Leads table showing active filters and debounced search]`
-- `[Screenshot 3: Dark mode representation]`
-- `[Screenshot 4: The 'Add Lead' modal with validation errors]`
-
----
-
 ## 🚦 Getting Started
 
 ### Prerequisites
